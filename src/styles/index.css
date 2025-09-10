@@ -1,0 +1,131 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Theme */
+body.light {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Dark Theme */
+body.dark {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+}
+
+/* Navbar/Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #0077cc;
+  color: white;
+}
+
+header button {
+  margin-left: 12px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Container spacing */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* Product List */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.product-item {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.light .product-item {
+  background-color: #fff;
+}
+
+body.dark .product-item {
+  background-color: #2a2a2a;
+}
+
+/* Product Item Styles */
+.product-item h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.product-item p {
+  margin: 4px 0;
+}
+
+.product-item button {
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product-item button:hover {
+  background: darkred;
+}
+
+/* Forms */
+form input,
+form button {
+  display: block;
+  width: 100%;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+form button {
+  background: #0077cc;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+form button:hover {
+  background: #005fa3;
+}
