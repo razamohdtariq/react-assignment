@@ -5,9 +5,7 @@ export default function ProductItem({ p, theme, onDelete }) {
   const text = theme === "light" ? "text-gray-900" : "text-gray-100";
 
   return (
-    <div
-      className={`${bg} ${text} p-4 rounded shadow-sm flex flex-col justify-between transition-transform transform hover:-translate-y-1`}
-    >
+    <div className="product-item">
       <div>
         <div className="font-medium">{p.name}</div>
         <div className="text-sm text-gray-500">{p.category}</div>

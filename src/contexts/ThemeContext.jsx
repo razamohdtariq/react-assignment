@@ -1,9 +1,9 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 
-// 1️⃣ Create the context
+// Create the context
 const ThemeContext = createContext();
 
-// 2️⃣ Provider component
+// Provider component
 export const ThemeProvider = ({ children }) => {
   // load initial theme from localStorage or default "light"
   const [theme, setTheme] = useState(() => {
@@ -28,7 +28,7 @@ export const ThemeProvider = ({ children }) => {
   );
 };
 
-// 3️⃣ Custom hook
+//  Custom hook
 export const useTheme = () => {
   return useContext(ThemeContext);
 };

@@ -54,7 +54,7 @@ export const ProductProvider = ({ children }) => {
   );
 };
 
-// ✅ Custom hook
+// Custom hook
 export const useProducts = () => {
   return useContext(ProductContext);
 };
